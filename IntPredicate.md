@@ -6,7 +6,7 @@
 # List of Validators
 
 ## equal
-Test a int to be equal to a specified int.
+Test an int to be equal to a specified int.
 
 | Storage | Type | Description |
 | :-      | :-   | :-          |
