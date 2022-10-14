@@ -1,3 +1,9 @@
 - [[Home]]
 - Predicates
   - [[BooleanPredicate]]
+  - [[BytePredicate]]
+  - [[ShortPredicate]]
+  - [[IntPredicate]]
+  - [[LongPredicate]]
+  - [[FloatPredicate]]
+  - [[DoublePredicate]]
