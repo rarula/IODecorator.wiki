@@ -7,3 +7,4 @@
   - [[LongPredicate]]
   - [[FloatPredicate]]
   - [[DoublePredicate]]
+  - [[ByteArrayPredicate]]
