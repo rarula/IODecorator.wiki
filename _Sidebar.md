@@ -9,3 +9,4 @@
   - [[DoublePredicate]]
   - [[ByteArrayPredicate]]
   - [[StringPredicate]]
+  - [[ListPredicate]]
