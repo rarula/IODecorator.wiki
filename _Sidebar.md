@@ -8,3 +8,4 @@
   - [[FloatPredicate]]
   - [[DoublePredicate]]
   - [[ByteArrayPredicate]]
+  - [[StringPredicate]]
