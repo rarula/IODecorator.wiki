@@ -11,3 +11,5 @@
   - [[StringPredicate]]
   - [[ListPredicate]]
   - [[CompoundPredicate]]
+  - [[IntArrayPredicate]]
+  - [[LongArrayPredicate]]
