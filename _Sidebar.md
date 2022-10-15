@@ -10,3 +10,4 @@
   - [[ByteArrayPredicate]]
   - [[StringPredicate]]
   - [[ListPredicate]]
+  - [[CompoundPredicate]]
