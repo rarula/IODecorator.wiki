@@ -36,15 +36,15 @@ function iodeco:api/throw
 # ...
 ```
 ```mcfunction
-data modify storage minecraft:_ input set value 1b
+data modify storage _ input set value 1b
 function example:util
 # -> TypeMismatchError: Expected type of 'input' is 'int | string', but received type is 'byte'.
 
-data modify storage minecraft:_ input set value 3
+data modify storage _ input set value 3
 function example:util
 # -> OK
 
-data modify storage minecraft:_ input set value "abc"
+data modify storage _ input set value "abc"
 function example:util
 # -> OK
 ```
