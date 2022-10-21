@@ -1,7 +1,5 @@
 NBTが指定された型のいずれかに一致するかどうかを検証します
 
-## 使い方
-
 ### 呼び出し
 ```mcfunction
 function iodeco:api/any
