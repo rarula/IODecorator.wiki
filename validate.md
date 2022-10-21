@@ -10,7 +10,9 @@ function iodeco:api/validate
 | :- | :- | :- |
 | iodeco: in.name | string | 対象のNBTの名前 |
 | iodeco: in.value | any | 対象のNBT |
-| iodeco: in.{type} | Predicate | 指定する条件 (条件を設定せずとも、何らかのデータが設定されている場合は、型の制限が有効になります) |
+| iodeco: in.{type} | Predicate | 指定する条件 |
+
+
 
 ### 戻り値
 | ストレージ | 型 | 説明 |
