@@ -1,6 +1,7 @@
 - [[Home]]
 - API
   - [[any]]
+  - [[validate]]
 - Predicates
   - [[BooleanPredicate]]
   - [[BytePredicate]]
