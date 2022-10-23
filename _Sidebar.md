@@ -19,3 +19,5 @@
   - [[CompoundPredicate]]
   - [[IntArrayPredicate]]
   - [[LongArrayPredicate]]
+- その他
+  - [[Types]]
