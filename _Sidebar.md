@@ -2,7 +2,7 @@
 - API
   - [[any]]
   - [[validate]]
-- Predicates
+- [[Predicate]]
   - [[BooleanPredicate]]
   - [[BytePredicate]]
   - [[ShortPredicate]]
