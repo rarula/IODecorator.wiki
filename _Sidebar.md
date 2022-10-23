@@ -3,6 +3,8 @@
   - [[any]]
   - [[validate]]
   - [[validate.optional]]
+  - [[throw]]
+  - [[uninstall]]
 - [[Predicate]]
   - [[BooleanPredicate]]
   - [[BytePredicate]]
