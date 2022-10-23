@@ -1,16 +1,16 @@
 ## Predicate のリスト
-| ストレージ | 型 |
+| 型 | Predicate |
 | :- | :- |
-| iodeco: in.boolean | [[BooleanPredicate]] |
-| iodeco: in.byte | [[BytePredicate]] |
-| iodeco: in.short | [[ShortPredicate]] |
-| iodeco: in.int | [[IntPredicate]] |
-| iodeco: in.long | [[LongPredicate]] |
-| iodeco: in.float | [[FloatPredicate]] |
-| iodeco: in.double | [[DoublePredicate]] |
-| iodeco: in.byteArray | [[ByteArrayPredicate]] |
-| iodeco: in.string | [[StringPredicate]] |
-| iodeco: in.list | [[ListPredicate]] |
-| iodeco: in.compound | [[CompoundPredicate]] |
-| iodeco: in.intArray | [[IntArrayPredicate]] |
-| iodeco: in.longArray | [[LongArrayPredicate]] |
+| boolean | [[BooleanPredicate]] |
+| byte | [[BytePredicate]] |
+| short | [[ShortPredicate]] |
+| int | [[IntPredicate]] |
+| long | [[LongPredicate]] |
+| float | [[FloatPredicate]] |
+| double | [[DoublePredicate]] |
+| byte_array | [[ByteArrayPredicate]] |
+| string | [[StringPredicate]] |
+| list | [[ListPredicate]] |
+| compound | [[CompoundPredicate]] |
+| int_array | [[IntArrayPredicate]] |
+| long_array | [[LongArrayPredicate]] |
