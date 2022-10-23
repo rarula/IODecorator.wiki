@@ -10,7 +10,7 @@ function iodeco:api/validate.optional
 | ストレージ | 型 | 説明 |
 | :- | :- | :- |
 | iodeco: in.name | string | 対象のNBTの名前 |
-| iodeco: in.value | any | 対象のNBT |
+| iodeco: in.value | any | (省略可) 対象のNBT |
 | iodeco: in.{type} | [Predicate](https://github.com/rarula/IODecorator/wiki/Predicate) | 指定する条件 |
 
 ### 戻り値
