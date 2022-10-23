@@ -12,3 +12,11 @@ compound Error = {
     detail?: any
 }
 ```
+
+## Result
+```
+compound Result = {
+    success: boolean,
+    error: Error
+}
+```
